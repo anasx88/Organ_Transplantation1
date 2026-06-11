@@ -1,0 +1,1901 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منظومة الشراكات المجتمعية غير الربحية | المركز السعودي لزراعة الأعضاء</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --scot-green: #168B4D;
+    --scot-blue: #357499;
+    --black: #000000;
+    --white: #FFFFFF;
+    --bg: #F7F9FA;
+    --card-bg: #FFFFFF;
+    --text: #1E1E1E;
+    --muted: #6B7280;
+    --border: #D9E2E8;
+    --green-light: #E8F5EE;
+    --blue-light: #E8F1F7;
+    --gradient: linear-gradient(135deg, #168B4D 0%, #357499 100%);
+    --gradient-light: linear-gradient(135deg, #E8F5EE 0%, #E8F1F7 100%);
+    --header-h: 64px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+    direction: rtl;
+  }
+
+  /* ── HEADER ── */
+  header {
+    position: fixed;
+    top: 0; right: 0; left: 0;
+    height: var(--header-h);
+    background: var(--white);
+    border-bottom: 2px solid var(--border);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    gap: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  }
+
+  .header-logo {
+    height: 36px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  .header-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--scot-green);
+    white-space: nowrap;
+    border-right: 2px solid var(--border);
+    padding-right: 20px;
+  }
+
+  .header-nav {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    flex: 1;
+    scrollbar-width: none;
+  }
+  .header-nav::-webkit-scrollbar { display: none; }
+
+  .header-nav a {
+    display: block;
+    padding: 5px 10px;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    border-radius: 5px;
+    white-space: nowrap;
+    transition: all .2s;
+    font-weight: 500;
+  }
+  .header-nav a:hover {
+    background: var(--gradient-light);
+    color: var(--scot-green);
+  }
+
+  /* ── LAYOUT ── */
+  main { padding-top: calc(var(--header-h) + 0px); }
+
+  section {
+    padding: 64px 0;
+  }
+  section:nth-child(even) { background: var(--white); }
+
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--gradient);
+    color: var(--white);
+    padding: 80px 0 64px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40%; left: -10%;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -20%; right: 5%;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .hero-logo {
+    height: 52px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    margin-bottom: 28px;
+    display: block;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    max-width: 800px;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    opacity: 0.9;
+    max-width: 700px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+  }
+
+  .hero-quote {
+    background: rgba(255,255,255,0.12);
+    border-right: 4px solid rgba(255,255,255,0.6);
+    padding: 16px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    max-width: 680px;
+    margin-bottom: 36px;
+    backdrop-filter: blur(4px);
+  }
+
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+  }
+
+  /* ── SECTION TITLE ── */
+  .sec-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--scot-green);
+    margin-bottom: 8px;
+    position: relative;
+    padding-bottom: 12px;
+  }
+  .sec-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 48px; height: 3px;
+    background: var(--gradient);
+    border-radius: 2px;
+  }
+
+  .sec-subtitle {
+    color: var(--muted);
+    margin-bottom: 32px;
+    font-size: 14px;
+  }
+
+  /* ── CARDS ── */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .cards-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .card:hover {
+    box-shadow: 0 6px 24px rgba(22,139,77,.1);
+    transform: translateY(-2px);
+  }
+
+  .card-icon {
+    width: 44px; height: 44px;
+    border-radius: 10px;
+    background: var(--gradient-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--scot-green);
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .card-number {
+    font-size: 28px;
+    font-weight: 800;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  /* ── TABLES ── */
+  .table-wrap { overflow-x: auto; margin-top: 24px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    min-width: 500px;
+  }
+
+  thead th {
+    background: var(--gradient);
+    color: var(--white);
+    padding: 12px 16px;
+    text-align: right;
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  tbody tr:nth-child(even) { background: #F7F9FA; }
+  tbody tr:hover { background: var(--green-light); }
+
+  tbody td {
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.7;
+  }
+
+  tbody td:first-child { font-weight: 600; color: var(--scot-green); }
+
+  /* ── PIPELINE ── */
+  .pipeline {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    flex-wrap: wrap;
+    margin: 28px 0;
+  }
+
+  .pipe-step {
+    background: var(--gradient);
+    color: var(--white);
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .pipe-arrow {
+    color: var(--scot-blue);
+    font-size: 18px;
+    padding: 0 4px;
+    font-weight: 700;
+  }
+
+  /* ── PHASES / TIMELINE ── */
+  .phases { display: grid; gap: 20px; margin-top: 28px; }
+
+  .phase-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .phase-num {
+    width: 40px; height: 40px;
+    background: var(--gradient);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .phase-card h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--scot-green);
+    margin-bottom: 6px;
+  }
+
+  .phase-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ── PILLARS (RUKAZ) ── */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .pillar {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    border-right: 4px solid var(--scot-green);
+    transition: box-shadow .2s;
+  }
+  .pillar:nth-child(even) { border-right-color: var(--scot-blue); }
+  .pillar:hover { box-shadow: 0 4px 16px rgba(22,139,77,.1); }
+
+  .pillar-n {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--scot-green);
+    background: var(--green-light);
+    padding: 2px 8px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+  .pillar:nth-child(even) .pillar-n {
+    color: var(--scot-blue);
+    background: var(--blue-light);
+  }
+
+  .pillar h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  /* ── LIFECYCLE ── */
+  .lifecycle {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .lc-step {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+    position: relative;
+  }
+
+  .lc-num {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 10px;
+  }
+
+  .lc-step p { font-size: 12.5px; font-weight: 600; color: var(--text); }
+
+  /* ── DASHBOARD MOCKUP ── */
+  .dashboard {
+    background: #0F1B2D;
+    border-radius: 16px;
+    padding: 28px;
+    color: var(--white);
+    margin-top: 28px;
+  }
+
+  .dashboard-note {
+    font-size: 11px;
+    color: #8899aa;
+    text-align: center;
+    margin-bottom: 20px;
+    background: rgba(255,255,255,0.05);
+    padding: 6px;
+    border-radius: 6px;
+  }
+
+  .dash-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .dash-kpi {
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .dash-kpi-val {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 4px;
+  }
+
+  .dash-kpi-val.green { color: #4ade80; }
+  .dash-kpi-val.blue { color: #60a5fa; }
+  .dash-kpi-val.amber { color: #fbbf24; }
+  .dash-kpi-val.red { color: #f87171; }
+
+  .dash-kpi-label {
+    font-size: 11px;
+    color: #8899aa;
+    line-height: 1.4;
+  }
+
+  .dash-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .dash-panel {
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    padding: 16px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+
+  .dash-panel-title {
+    font-size: 12px;
+    color: #8899aa;
+    margin-bottom: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .dash-bar {
+    margin-bottom: 10px;
+  }
+
+  .dash-bar-label {
+    font-size: 11px;
+    color: #ccc;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+  }
+
+  .dash-bar-track {
+    height: 8px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .dash-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #168B4D, #357499);
+  }
+
+  .dash-risk { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .risk-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .risk-dot.green { background: #4ade80; }
+  .risk-dot.amber { background: #fbbf24; }
+  .risk-dot.red { background: #f87171; }
+  .risk-text { font-size: 12px; color: #ccc; }
+
+  /* ── TRANSFORMATION ── */
+  .transform-grid {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    gap: 0;
+    margin-top: 28px;
+    align-items: stretch;
+  }
+
+  .from-col, .to-col {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+  }
+
+  .from-col { border-right: 3px solid #e5e7eb; }
+  .to-col { border-right: 3px solid var(--scot-green); }
+
+  .trans-head {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .to-col .trans-head { color: var(--scot-green); }
+
+  .trans-item {
+    font-size: 13px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+  }
+  .trans-item:last-child { border-bottom: none; }
+
+  .arrow-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding-top: 60px;
+  }
+
+  .arrow-col span {
+    font-size: 18px;
+    color: var(--scot-green);
+    font-weight: 700;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline { margin-top: 28px; }
+
+  .tl-item {
+    display: grid;
+    grid-template-columns: 180px 4px 1fr;
+    gap: 0 20px;
+    margin-bottom: 24px;
+    align-items: start;
+  }
+
+  .tl-label {
+    text-align: left;
+    padding: 12px 16px;
+    background: var(--gradient);
+    color: var(--white);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .tl-line {
+    background: var(--gradient);
+    width: 4px;
+    margin-top: 16px;
+    height: calc(100% + 24px);
+  }
+
+  .tl-item:last-child .tl-line { height: 20px; }
+
+  .tl-content {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  /* ── EMAIL BOX ── */
+  .email-box {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 32px;
+    margin-top: 28px;
+    position: relative;
+  }
+
+  .email-box::before {
+    content: 'بريد رسمي';
+    position: absolute;
+    top: -11px; right: 24px;
+    background: var(--scot-green);
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 10px;
+  }
+
+  .email-header-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .email-subject {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--scot-green);
+  }
+
+  .btn-copy {
+    background: var(--gradient);
+    color: var(--white);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: opacity .2s;
+    white-space: nowrap;
+  }
+  .btn-copy:hover { opacity: 0.85; }
+
+  .email-body {
+    font-size: 14px;
+    line-height: 2;
+    color: var(--text);
+    white-space: pre-line;
+  }
+
+  /* ── DECISION ── */
+  .decisions {
+    display: grid;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .decision-item {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    display: flex;
+    gap: 14px;
+    align-items: start;
+    transition: box-shadow .2s;
+  }
+  .decision-item:hover { box-shadow: 0 4px 16px rgba(22,139,77,.1); }
+
+  .dec-num {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .dec-text { font-size: 14px; font-weight: 600; color: var(--text); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    color: rgba(255,255,255,0.7);
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  footer img {
+    height: 40px;
+    filter: brightness(0) invert(1) opacity(0.6);
+    margin-bottom: 16px;
+    display: block;
+    margin-left: auto; margin-right: auto;
+  }
+
+  footer .footer-tagline {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  footer p { font-size: 12px; }
+
+  /* ── HIGHLIGHT BOX ── */
+  .highlight {
+    background: var(--gradient-light);
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--scot-green);
+    padding: 16px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 20px 0;
+  }
+
+  .highlight.blue {
+    border-right-color: var(--scot-blue);
+    background: var(--blue-light);
+  }
+
+  /* ── INLINE GRID ── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  /* ── METHODOLOGY STEPS ── */
+  .method-steps { display: grid; gap: 16px; margin-top: 28px; }
+
+  .method-step {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 26px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .method-icon {
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: var(--gradient);
+    color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  .method-step h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--scot-blue);
+    margin-bottom: 8px;
+  }
+
+  .method-step ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .method-step ul li {
+    font-size: 13px;
+    color: var(--muted);
+    padding: 3px 0;
+    padding-right: 16px;
+    position: relative;
+  }
+  .method-step ul li::before {
+    content: '←';
+    position: absolute;
+    right: 0;
+    color: var(--scot-green);
+    font-size: 11px;
+  }
+
+  /* ── GOVERNANCE ── */
+  .gov-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .gov-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+  }
+
+  .gov-card .gov-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .gov-card h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--scot-green);
+    margin-bottom: 6px;
+  }
+
+  .gov-card p { font-size: 12px; color: var(--muted); }
+
+  /* ── PRINT ── */
+  @media print {
+    header { position: static; box-shadow: none; }
+    .no-print { display: none !important; }
+    section { page-break-inside: avoid; }
+    .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .dashboard { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    table { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    thead th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  /* ── MOBILE ── */
+  @media (max-width: 768px) {
+    .header-title { display: none; }
+    .hero h1 { font-size: 20px; }
+    .cards { grid-template-columns: 1fr; }
+    .two-col { grid-template-columns: 1fr; }
+    .transform-grid { grid-template-columns: 1fr; }
+    .arrow-col { display: none; }
+    .dash-row { grid-template-columns: 1fr; }
+    .dash-kpis { grid-template-columns: repeat(2, 1fr); }
+    .tl-item { grid-template-columns: 120px 4px 1fr; }
+    .pipeline { gap: 4px; }
+    section { padding: 40px 0; }
+    .lifecycle { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════ HEADER ═══════════════════ -->
+<header>
+  <img src="assets/logo.svg" alt="المركز السعودي لزراعة الأعضاء" class="header-logo">
+  <div class="header-title">منظومة الشراكات المجتمعية غير الربحية</div>
+  <nav class="header-nav no-print">
+    <a href="#overview">نظرة عامة</a>
+    <a href="#why">لماذا المشروع؟</a>
+    <a href="#methodology">كيف بنينا المنظومة؟</a>
+    <a href="#references">المرجعيات</a>
+    <a href="#components">مكونات الحزمة</a>
+    <a href="#pillars">الركائز الست</a>
+    <a href="#lifecycle">دورة الحياة</a>
+    <a href="#governance">الحوكمة</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#roadmap">خارطة الطريق</a>
+    <a href="#files">الملفات</a>
+    <a href="#email">الإيميل</a>
+    <a href="#decision">القرار المطلوب</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero" id="overview">
+  <div class="container">
+    <img src="assets/logo.svg" alt="شعار المركز السعودي لزراعة الأعضاء" class="hero-logo">
+    <h1>منظومة الشراكات المجتمعية غير الربحية<br>لدعم توجهات المركز السعودي لزراعة الأعضاء</h1>
+    <p class="hero-desc">
+      منظومة استراتيجية وتشغيلية متكاملة تهدف إلى تحويل الشراكات من اتفاقيات ومبادرات متفرقة إلى محفظة شراكات مؤثرة، مرتبطة بالركائز الاستراتيجية، قابلة للقياس، ومدعومة بسياسات وإجراءات ونماذج تشغيل ولوحة مؤشرات.
+    </p>
+    <div class="hero-quote">
+      ✦ نجاح الشراكات لا يقاس بعدد الاتفاقيات الموقعة، بل بالأثر المتحقق على الركائز الاستراتيجية للمركز.
+    </div>
+    <div class="hero-badges">
+      <span class="badge">🎯 استراتيجية</span>
+      <span class="badge">📋 سياسة</span>
+      <span class="badge">⚙️ إجراءات</span>
+      <span class="badge">📝 نماذج</span>
+      <span class="badge">📊 بيانات</span>
+      <span class="badge">📈 Dashboard</span>
+      <span class="badge">✅ قرار إداري</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ماذا قمنا ═══════════════════ -->
+<section id="what-we-did">
+  <div class="container">
+    <h2 class="sec-title">ماذا قمنا به؟</h2>
+    <p class="sec-subtitle">العمل لم يكن مجرد إعداد عرض أو خطة، بل بناء حزمة متكاملة من المخرجات المترابطة</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>المخرج</th>
+            <th>ما تم عمله</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>الخطة الاستراتيجية والتنفيذية</td><td>تحديد التوجه، الأهداف، المبادرات، الحوكمة، خارطة الطريق والمؤشرات للسنوات 1/3/5</td></tr>
+          <tr><td>السياسة المطورة</td><td>ضبط النطاق، المبادئ، الصلاحيات، الضوابط، الالتزام، الخصوصية، والمراجعة</td></tr>
+          <tr><td>دليل SOPs</td><td>تحويل السياسة إلى 9 إجراءات تشغيلية بـ SLA وتصعيد ونقاط تحكم ومؤشرات لكل مرحلة</td></tr>
+          <tr><td>قاموس بيانات Dashboard</td><td>توحيد الحقول، مصادر البيانات، المالكين، قواعد الجودة، وعلاقات الجداول</td></tr>
+          <tr><td>Excel التشغيلي</td><td>نماذج الإدخال والتقييم والتصنيف والمتابعة والمخاطر والمؤشرات</td></tr>
+          <tr><td>Flowchart دورة الحياة</td><td>توضيح دورة حياة الشراكة بصريًا (SVG + HTML)</td></tr>
+          <tr><td>العرض التنفيذي</td><td>تلخيص الحزمة للإدارة العليا (PowerPoint + PDF)</td></tr>
+          <tr><td>صفحة HTML (هذه الصفحة)</td><td>توثيق المشروع كاملًا كدستور قابل للرجوع إليه والطباعة</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      المخرج النهائي ليس ملفًا واحدًا، بل منظومة عمل مترابطة: استراتيجية → سياسة → إجراءات → نماذج → بيانات → Dashboard → قرار.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ لماذا ═══════════════════ -->
+<section id="why">
+  <div class="container">
+    <h2 class="sec-title">لماذا نحتاج هذه المنظومة؟</h2>
+    <p class="sec-subtitle">التحديات التي دفعت لبناء هذه المنظومة والأثر المترتب على كل منها</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>التحدي</th><th>الأثر</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>اتفاقيات عامة أو متفرقة</td><td>ضعف القيمة المضافة وصعوبة إثبات الأثر</td></tr>
+          <tr><td>غياب تصنيف الشراكات</td><td>صعوبة تحديد الأولويات ومستوى الاعتماد المطلوب</td></tr>
+          <tr><td>ضعف قياس الأثر</td><td>التركيز على النشاط بدل النتيجة، وصعوبة إثبات عائد الشراكة</td></tr>
+          <tr><td>عدم وضوح الصلاحيات</td><td>تأخر الاعتماد والتنفيذ وتداخل الأدوار</td></tr>
+          <tr><td>ضعف جودة البيانات</td><td>Dashboard غير موثوق، وقرارات غير مبنية على أدلة</td></tr>
+          <tr><td>تفاوت تقييم الشركاء</td><td>مخاطر نظامية وتشغيلية وسمعية ومالية</td></tr>
+          <tr><td>عدم ربط الشراكات بالركائز</td><td>صعوبة إثبات أثر الشراكات على توجهات المركز</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="highlight">
+      المشكلة ليست في وجود الشراكات؛ المشكلة في غياب دورة ضبط تربط الاحتياج، بالركيزة، بالشريك، بالمؤشر، ثم بالقرار.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ التحول ═══════════════════ -->
+<section id="transformation">
+  <div class="container">
+    <h2 class="sec-title">التحول المطلوب</h2>
+    <p class="sec-subtitle">انتقال منظومي من نموذج الاتفاقيات إلى نموذج الأثر</p>
+    <div class="transform-grid">
+      <div class="from-col">
+        <div class="trans-head">⬤ الوضع الحالي</div>
+        <div class="trans-item">اتفاقيات متفرقة</div>
+        <div class="trans-item">مبادرات غير مرتبطة بركائز</div>
+        <div class="trans-item">قياس عدد الأنشطة فقط</div>
+        <div class="trans-item">قرارات تقديرية</div>
+        <div class="trans-item">متابعة غير موحدة</div>
+        <div class="trans-item">بيانات مشتتة</div>
+        <div class="trans-item">سياسة عامة</div>
+      </div>
+      <div class="arrow-col">
+        <span>←</span><span>←</span><span>←</span><span>←</span><span>←</span><span>←</span><span>←</span>
+      </div>
+      <div class="to-col">
+        <div class="trans-head" style="color:var(--scot-green)">✦ المنظومة المقترحة</div>
+        <div class="trans-item">محفظة شراكات مؤثرة</div>
+        <div class="trans-item">مبادرات مرتبطة بالركائز الست</div>
+        <div class="trans-item">قياس KPI / Output / Outcome / Impact</div>
+        <div class="trans-item">قرارات مبنية على Dashboard</div>
+        <div class="trans-item">SOPs وSLA وتصعيد واضح</div>
+        <div class="trans-item">قاموس بيانات موحد</div>
+        <div class="trans-item">منظومة سياسة + إجراءات + نماذج + بيانات</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ METHODOLOGY ═══════════════════ -->
+<section id="methodology">
+  <div class="container">
+    <h2 class="sec-title">كيف بنينا السياسات والإجراءات؟</h2>
+    <p class="sec-subtitle">منهجية متدرجة من 8 مراحل — من فهم الوضع الحالي إلى بناء العرض التنفيذي</p>
+
+    <div class="method-steps">
+
+      <div class="method-step">
+        <div class="method-icon">١</div>
+        <div>
+          <h4>المرحلة 1: فهم الوضع الحالي</h4>
+          <ul>
+            <li>مراجعة السياسة الحالية للشراكات المجتمعية غير الربحية</li>
+            <li>تحديد ما هو موجود: الغرض، النطاق، التعاريف، مراحل الاتفاقية، التوقيع، المتابعة، الإغلاق</li>
+            <li>اعتبار السياسة الحالية خط أساس Baseline وليس وثيقة كافية بذاتها</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٢</div>
+        <div>
+          <h4>المرحلة 2: جمع المرجعيات</h4>
+          <ul>
+            <li>جمع المرجعيات النظامية والتنظيمية ذات العلاقة بالشراكات غير الربحية</li>
+            <li>ربطها بالمشاركة المجتمعية، الحوكمة، التبرعات، الشراكات الصحية، ورؤية 2030</li>
+            <li>التحقق من قوة كل مرجع والجهة المالكة له</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٣</div>
+        <div>
+          <h4>المرحلة 3: بناء مصفوفة المرجعيات</h4>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:10px">كل مرجع تم ربطه بـ:</p>
+          <ul>
+            <li>اسم المرجع والجهة المالكة ومصدره</li>
+            <li>النص أو البند المستند عليه (منع الاستنتاج غير الموثق)</li>
+            <li>وجه الاستدلال: لماذا نستخدم هذا المرجع تحديدًا</li>
+            <li>موضع الاستخدام: أين يظهر في السياسة أو الإجراء</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٤</div>
+        <div>
+          <h4>المرحلة 4: تحليل الفجوات</h4>
+          <ul>
+            <li>ضعف قياس الأثر (Output فقط، دون Outcome أو Impact)</li>
+            <li>عدم وجود تصنيف واضح للشراكات ومستوى الاعتماد المناسب</li>
+            <li>الحاجة إلى تقييم الشريك Due Diligence</li>
+            <li>الحاجة إلى SLA وتصعيد واضح لكل مرحلة</li>
+            <li>الحاجة إلى Dashboard وقاموس بيانات موحد</li>
+            <li>الحاجة إلى RACI وصلاحيات محددة</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٥</div>
+        <div>
+          <h4>المرحلة 5: بناء السياسة المطورة</h4>
+          <p style="font-size:13px;color:var(--muted)">تم تحويل الفجوات إلى سياسة مطورة تشمل: الغرض، النطاق، المرجعيات، التعاريف، المبادئ العامة، الركائز الست، تصنيف الشراكات، ضوابط اختيار الشريك، الحوكمة والصلاحيات، التبرعات والدعم العيني، الإعلام والخصوصية، قياس الأداء والأثر، إدارة المخاطر، الإغلاق والتجديد.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٦</div>
+        <div>
+          <h4>المرحلة 6: بناء الإجراءات التشغيلية SOPs (9 مراحل)</h4>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:8px">لكل إجراء تم تحديد: الهدف، النطاق، المدخلات، الخطوات، المسؤوليات، المخرجات، SLA، التصعيد، النماذج المرتبطة، مؤشرات الإجراء، Control Point، معيار قبول المخرج، والبيانات الناتجة للـDashboard.</p>
+          <ul>
+            <li>استقبال وطلب الشراكة</li>
+            <li>تحليل احتياج الإدارة</li>
+            <li>تقييم الشريك غير الربحي</li>
+            <li>تصنيف الشراكة</li>
+            <li>تصميم المبادرة والمؤشرات</li>
+            <li>المراجعة والاعتماد والتوقيع</li>
+            <li>التنفيذ والمتابعة</li>
+            <li>قياس الأثر والقيمة المضافة</li>
+            <li>الإغلاق أو التجديد</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٧</div>
+        <div>
+          <h4>المرحلة 7: بناء النماذج والبيانات</h4>
+          <p style="font-size:13px;color:var(--muted)">تم بناء النماذج والـExcel وقاموس البيانات لربط التشغيل بالقياس، بحيث لا يبقى العمل وصفًا نظريًا بل يتحول إلى بيانات قابلة للمتابعة وإطعام Dashboard.</p>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="method-icon">٨</div>
+        <div>
+          <h4>المرحلة 8: بناء العرض التنفيذي</h4>
+          <p style="font-size:13px;color:var(--muted)">تم تلخيص المنظومة للإدارة العليا في عرض تنفيذي (PowerPoint + PDF) يركز على المشكلة، الحل، مكونات الحزمة، الركائز، التشغيل، القياس، خارطة الطريق، والقرارات المطلوبة.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="highlight blue">
+      لم يتم بناء السياسة والإجراءات على اجتهاد عام فقط، بل على سياسة داخلية، مرجعيات رسمية، تحليل فجوات، ثم تحويل ذلك إلى إجراءات ونماذج ومؤشرات.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ REFERENCES ═══════════════════ -->
+<section id="references">
+  <div class="container">
+    <h2 class="sec-title">المرجعيات التي اعتمدنا عليها</h2>
+    <p class="sec-subtitle">كل مرجع تم ربطه بهدف واضح واستخدام محدد داخل السياسة والإجراءات</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>المرجع</th><th>الجهة</th><th>كيف استخدمناه؟</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>السياسة الحالية للشراكات المجتمعية غير الربحية</td>
+            <td>المركز السعودي لزراعة الأعضاء</td>
+            <td>خط أساس Baseline لتحليل الوضع الحالي والفجوات</td>
+          </tr>
+          <tr>
+            <td>نظام الجمعيات والمؤسسات الأهلية</td>
+            <td>هيئة الخبراء بمجلس الوزراء</td>
+            <td>التحقق من نظامية الشريك غير الربحي وترخيصه</td>
+          </tr>
+          <tr>
+            <td>اللائحة التنفيذية لنظام الجمعيات والمؤسسات الأهلية (2025)</td>
+            <td>المركز الوطني لتنمية القطاع غير الربحي</td>
+            <td>فحص الحوكمة والامتثال ودعم Due Diligence</td>
+          </tr>
+          <tr>
+            <td>قواعد حوكمة الجمعيات والمؤسسات الأهلية</td>
+            <td>المركز الوطني لتنمية القطاع غير الربحي</td>
+            <td>دعم تقييم الشريك وفحص الشفافية والحوكمة</td>
+          </tr>
+          <tr>
+            <td>ضوابط جمع التبرعات أو الدعم العيني</td>
+            <td>الجهات المختصة</td>
+            <td>ضبط أي دعم مالي أو عيني ضمن الشراكات</td>
+          </tr>
+          <tr>
+            <td>الشراكات مع مؤسسات المجتمع المدني / الشراكات الصحية الاستراتيجية</td>
+            <td>وزارة الصحة</td>
+            <td>ربط الشراكات بالأثر الصحي والمجتمعي وتصميم شراكات مؤثرة</td>
+          </tr>
+          <tr>
+            <td>سياسة المشاركة المجتمعية</td>
+            <td>وزارة الموارد البشرية والتنمية الاجتماعية</td>
+            <td>دعم مفهوم المشاركة وقياس صوت المستفيد</td>
+          </tr>
+          <tr>
+            <td>رؤية المملكة 2030 وبرنامج تحول القطاع الصحي</td>
+            <td>المرجعيات الوطنية</td>
+            <td>مواءمة الشراكات مع التوجه الوطني والأثر الاستراتيجي</td>
+          </tr>
+          <tr>
+            <td>دليل الهوية البصرية للمركز</td>
+            <td>المركز السعودي لزراعة الأعضاء</td>
+            <td>تطبيق الهوية البصرية على العرض والصفحة والمخرجات</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ COMPONENTS ═══════════════════ -->
+<section id="components">
+  <div class="container">
+    <h2 class="sec-title">مكونات الحزمة</h2>
+    <p class="sec-subtitle">مسار متكامل من الاستراتيجية إلى القرار</p>
+
+    <div class="pipeline">
+      <div class="pipe-step">استراتيجية</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">سياسة</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">إجراءات</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">نماذج</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">بيانات</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">Dashboard</div>
+      <div class="pipe-arrow">←</div>
+      <div class="pipe-step">قرار</div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">🗺️</div>
+        <h3>الخطة الاستراتيجية والتنفيذية</h3>
+        <p>تحدد التوجه الاستراتيجي، الأهداف، المبادرات، الحوكمة، المؤشرات، وخارطة الطريق للسنوات 1/3/5. تترجم كل ركيزة إلى أهداف تشغيلية وشركاء مستهدفين.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📜</div>
+        <h3>السياسة المطورة</h3>
+        <p>تحدد المبادئ، النطاق، الصلاحيات، الضوابط، الالتزام، التبرعات، الإعلام، الخصوصية، والمراجعة. تستند إلى مرجعيات داخلية ورسمية.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚙️</div>
+        <h3>دليل الإجراءات التشغيلية SOPs</h3>
+        <p>تحول السياسة والخطة إلى 9 خطوات تشغيلية واضحة بمسؤوليات وSLA وتصعيد ونقاط تحكم Control Points.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>Excel التشغيلي</h3>
+        <p>يوفر نماذج الإدخال والتقييم والتصنيف والمتابعة والمخاطر والمؤشرات. ربط مباشر بين التشغيل اليومي والقياس.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🗃️</div>
+        <h3>قاموس بيانات Dashboard</h3>
+        <p>يوحد الحقول، مصادر البيانات، المالكين، قواعد الجودة، علاقات الجداول، وسرية البيانات. يضمن موثوقية Dashboard.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📈</div>
+        <h3>لوحة المؤشرات Dashboard</h3>
+        <p>تعرض الأداء، الأثر، المخاطر، والقرارات المطلوبة. بيانات مباشرة من النماذج والإجراءات التشغيلية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PILLARS ═══════════════════ -->
+<section id="pillars">
+  <div class="container">
+    <h2 class="sec-title">الركائز الاستراتيجية الست</h2>
+    <p class="sec-subtitle">لا تُقبل أي شراكة ما لم ترتبط بركيزة واضحة وأثر قابل للقياس</p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 1</div>
+        <h4>زيادة عدد المتبرعين بالأعضاء</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات تسهم في الوصول للفئات المجتمعية وتحفيز التفاعل والتسجيل والاستفسارات.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 2</div>
+        <h4>تعزيز الوعي المجتمعي وتصحيح المفاهيم الخاطئة</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات تنتج محتوى موثوقًا وتصحح المفاهيم المرتبطة بالتبرع وزراعة الأعضاء.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 3</div>
+        <h4>دعم وتمكين برامج زراعة الأعضاء</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات مساندة للمرضى والأسر والبرامج والجهات الصحية ذات العلاقة.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 4</div>
+        <h4>دعم وتمكين الأبحاث والدراسات العلمية والابتكار</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات أكاديمية وبحثية وابتكارية تدعم القرارات المبنية على الدليل.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 5</div>
+        <h4>تطوير الامتيازات والمزايا المقدمة للمتبرعين وذويهم</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات تعزز التقدير والخدمات المساندة وتجربة المتبرعين وذويهم.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-n">الركيزة 6</div>
+        <h4>الشراكات الاستراتيجية والتنموية المستدامة</h4>
+        <p style="font-size:12px;color:var(--muted);margin-top:6px">شراكات طويلة المدى ذات أثر وقيمة مضافة ومحفظة واضحة قابلة للمتابعة.</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      ✦ قاعدة إلزامية: لا تعتمد أي شراكة ما لم يتم تحديد الركيزة الأساسية ومؤشر واحد على الأقل لقياس المخرج أو النتيجة.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ LIFECYCLE ═══════════════════ -->
+<section id="lifecycle">
+  <div class="container">
+    <h2 class="sec-title">دورة حياة الشراكة</h2>
+    <p class="sec-subtitle">9 مراحل تشغيلية — لا توقيع قبل تقييم الشريك وتصميم المؤشرات</p>
+
+    <div class="lifecycle">
+      <div class="lc-step">
+        <div class="lc-num">1</div>
+        <p>استقبال وطلب الشراكة</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">2</div>
+        <p>تحليل احتياج الإدارة</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">3</div>
+        <p>تقييم الشريك غير الربحي</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">4</div>
+        <p>تصنيف الشراكة</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">5</div>
+        <p>تصميم المبادرة والمؤشرات</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">6</div>
+        <p>المراجعة والاعتماد والتوقيع</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">7</div>
+        <p>التنفيذ والمتابعة</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">8</div>
+        <p>قياس الأثر والقيمة المضافة</p>
+      </div>
+      <div class="lc-step">
+        <div class="lc-num">9</div>
+        <p>الإغلاق أو التجديد</p>
+      </div>
+    </div>
+
+    <div class="highlight">
+      ✦ لا توقيع قبل تقييم الشريك وتصميم المؤشرات — كل شراكة تمر من بوابة مزدوجة: أهلية الشريك + قيمة الشراكة.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ GOVERNANCE ═══════════════════ -->
+<section id="governance">
+  <div class="container">
+    <h2 class="sec-title">الحوكمة والتشغيل</h2>
+    <p class="sec-subtitle">أدوار ومسؤوليات واضحة لكل طرف في دورة حياة الشراكة</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>الدور</th><th>المسؤولية</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>قسم الشراكات المجتمعية</td><td>المالك التشغيلي والمنسق العام لدورة حياة الشراكة كاملة</td></tr>
+          <tr><td>الإدارات المالكة</td><td>تحديد الاحتياج ومتابعة التنفيذ وتوفير البيانات والتقارير</td></tr>
+          <tr><td>الشؤون القانونية</td><td>مراجعة الاتفاقيات عند الحاجة والتحقق من الامتثال النظامي</td></tr>
+          <tr><td>التواصل المؤسسي</td><td>مراجعة الرسائل والمحتوى والمخاطر الإعلامية قبل النشر</td></tr>
+          <tr><td>الشريك غير الربحي</td><td>تنفيذ الالتزامات وتزويد البيانات والتقارير في المواعيد المحددة</td></tr>
+          <tr><td>صاحب الصلاحية</td><td>اعتماد، تصعيد، تجديد، تطوير أو إيقاف الشراكة</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="gov-grid">
+      <div class="gov-card">
+        <div class="gov-icon">👥</div>
+        <h4>RACI</h4>
+        <p>مصفوفة أدوار ومسؤوليات محددة لكل إجراء وكل مرحلة</p>
+      </div>
+      <div class="gov-card">
+        <div class="gov-icon">⏱️</div>
+        <h4>SLA</h4>
+        <p>مستوى خدمة محدد لكل مرحلة من مراحل دورة الحياة</p>
+      </div>
+      <div class="gov-card">
+        <div class="gov-icon">🔒</div>
+        <h4>Control Points</h4>
+        <p>نقاط تحكم إلزامية لمنع تجاوز المراحل دون اعتماد</p>
+      </div>
+      <div class="gov-card">
+        <div class="gov-icon">📢</div>
+        <h4>Escalation Matrix</h4>
+        <p>مسار تصعيد واضح عند التعثر أو تجاوز الصلاحيات</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PARTNER EVAL ═══════════════════ -->
+<section id="partner-eval">
+  <div class="container">
+    <h2 class="sec-title">تقييم الشريك وتصنيف الشراكة</h2>
+    <p class="sec-subtitle">بوابة مزدوجة للقبول: أهلية الشريك + قيمة الشراكة</p>
+
+    <div class="two-col">
+      <div>
+        <h3 style="font-size:15px;font-weight:700;color:var(--scot-blue);margin-bottom:16px">معايير تقييم الشريك Due Diligence</h3>
+        <div class="cards" style="grid-template-columns:1fr;gap:10px;margin-top:0">
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">النظامية والترخيص</h3>
+            <p>التحقق من التسجيل الرسمي والترخيص النظامي للجهة</p>
+          </div>
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">الملاءمة الاستراتيجية</h3>
+            <p>ارتباط أهداف الشريك بأهداف المركز والركائز الست</p>
+          </div>
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">القدرة التنفيذية</h3>
+            <p>امتلاك الكوادر والموارد والخبرة اللازمة للتنفيذ</p>
+          </div>
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">الحوكمة والشفافية</h3>
+            <p>وضوح الهيكل التنظيمي وآليات الإفصاح</p>
+          </div>
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">السمعة والمخاطر</h3>
+            <p>تقييم المخاطر السمعية والتشغيلية والإعلامية</p>
+          </div>
+          <div class="card" style="padding:14px 18px">
+            <h3 style="margin-bottom:4px">الاستدامة والقيمة المضافة</h3>
+            <p>قدرة الشراكة على الاستمرار وتحقيق أثر واضح</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:15px;font-weight:700;color:var(--scot-blue);margin-bottom:16px">تصنيف مستوى الشراكة</h3>
+        <div class="table-wrap" style="margin-top:0">
+          <table style="min-width:300px">
+            <thead><tr><th>المستوى</th><th>المتطلبات</th></tr></thead>
+            <tbody>
+              <tr><td>استراتيجية</td><td>اعتماد قيادي، خطة تنفيذ، مؤشرات، تقرير ربع سنوي</td></tr>
+              <tr><td>تنموية ذات أثر</td><td>اعتماد إداري، خطة تنفيذ، مؤشرات متابعة</td></tr>
+              <tr><td>تشغيلية / توعوية</td><td>اعتماد تشغيلي، تقرير متابعة</td></tr>
+              <tr><td>محدودة الأثر</td><td>اعتماد مشروط أو إعادة تصميم</td></tr>
+              <tr><td>غير مناسبة</td><td>رفض أو إيقاف</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ MEASUREMENT ═══════════════════ -->
+<section id="measurement">
+  <div class="container">
+    <h2 class="sec-title">قياس الأداء والأثر</h2>
+    <p class="sec-subtitle">المؤشر لا يكتمل إلا إذا كان له مصدر بيانات ومالك ودورية تحديث وطريقة احتساب</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>المستوى</th><th>السؤال</th><th>مثال تطبيقي</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>KPI</td><td>ماذا نفذنا؟</td><td>عدد المبادرات المنفذة / نسبة الاتفاقيات الفاعلة</td></tr>
+          <tr><td>Output</td><td>ماذا أنتجنا؟</td><td>عدد المستفيدين / المواد التوعوية / الفعاليات المنجزة</td></tr>
+          <tr><td>Outcome</td><td>ماذا تغير مباشرة؟</td><td>تحسن مستوى الوعي / رضا المستفيد / عدد الاستفسارات عن التبرع</td></tr>
+          <tr><td>Impact</td><td>ما الأثر الاستراتيجي؟</td><td>تعزيز الثقة / دعم نمو قاعدة المتبرعين / تحسين تجربة المتبرع وذويه</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ DASHBOARD ═══════════════════ -->
+<section id="dashboard">
+  <div class="container">
+    <h2 class="sec-title">لوحة المؤشرات — Dashboard</h2>
+    <p class="sec-subtitle">محاكاة مرئية للوحة مؤشرات الشراكات المجتمعية</p>
+
+    <div class="dashboard">
+      <div class="dashboard-note">⚠️ الأرقام الواردة هي أمثلة عرضية توضيحية فقط — يتم استبدالها ببيانات حقيقية بعد التفعيل</div>
+
+      <div class="dash-kpis">
+        <div class="dash-kpi">
+          <div class="dash-kpi-val green">24</div>
+          <div class="dash-kpi-label">إجمالي الشراكات</div>
+        </div>
+        <div class="dash-kpi">
+          <div class="dash-kpi-val green">18</div>
+          <div class="dash-kpi-label">شراكات فاعلة</div>
+        </div>
+        <div class="dash-kpi">
+          <div class="dash-kpi-val amber">4</div>
+          <div class="dash-kpi-label">تحتاج متابعة</div>
+        </div>
+        <div class="dash-kpi">
+          <div class="dash-kpi-val red">2</div>
+          <div class="dash-kpi-label">قرارات مطلوبة</div>
+        </div>
+        <div class="dash-kpi">
+          <div class="dash-kpi-val blue">6</div>
+          <div class="dash-kpi-label">مبادرات منفذة</div>
+        </div>
+        <div class="dash-kpi">
+          <div class="dash-kpi-val green">83%</div>
+          <div class="dash-kpi-label">نسبة الإنجاز</div>
+        </div>
+      </div>
+
+      <div class="dash-row">
+        <div class="dash-panel">
+          <div class="dash-panel-title">أداء الركائز الست</div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>زيادة عدد المتبرعين</span><span>72%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:72%"></div></div>
+          </div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>الوعي المجتمعي</span><span>88%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:88%"></div></div>
+          </div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>دعم برامج الزراعة</span><span>65%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:65%"></div></div>
+          </div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>الأبحاث والابتكار</span><span>50%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:50%"></div></div>
+          </div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>امتيازات المتبرعين</span><span>60%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:60%"></div></div>
+          </div>
+          <div class="dash-bar">
+            <div class="dash-bar-label"><span>الشراكات الاستراتيجية</span><span>45%</span></div>
+            <div class="dash-bar-track"><div class="dash-bar-fill" style="width:45%"></div></div>
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <div class="dash-panel-title">المخاطر والتصعيد</div>
+          <div class="dash-risk"><div class="risk-dot green"></div><div class="risk-text">14 شراكة — مخاطر منخفضة</div></div>
+          <div class="dash-risk"><div class="risk-dot amber"></div><div class="risk-text">7 شراكات — مخاطر متوسطة</div></div>
+          <div class="dash-risk"><div class="risk-dot red"></div><div class="risk-text">3 شراكات — تحتاج تصعيد</div></div>
+          <div style="margin-top:16px">
+            <div class="dash-panel-title">محفظة الشركاء</div>
+            <div class="dash-risk"><span style="font-size:11px;color:#ccc">استراتيجية</span> &nbsp;<span style="color:#4ade80;font-size:12px;font-weight:700">5</span></div>
+            <div class="dash-risk"><span style="font-size:11px;color:#ccc">تنموية</span> &nbsp;<span style="color:#60a5fa;font-size:12px;font-weight:700">8</span></div>
+            <div class="dash-risk"><span style="font-size:11px;color:#ccc">تشغيلية</span> &nbsp;<span style="color:#fbbf24;font-size:12px;font-weight:700">11</span></div>
+          </div>
+          <div style="margin-top:16px">
+            <div class="dash-panel-title">القرارات المطلوبة</div>
+            <div class="dash-risk"><div class="risk-dot red"></div><div class="risk-text">شراكة "أ" — انتهت المدة، قرار تجديد</div></div>
+            <div class="dash-risk"><div class="risk-dot amber"></div><div class="risk-text">شراكة "ب" — تأخر التقرير الربعي</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ROADMAP ═══════════════════ -->
+<section id="roadmap">
+  <div class="container">
+    <h2 class="sec-title">خارطة الطريق</h2>
+    <p class="sec-subtitle">ثلاث مراحل زمنية من التفعيل التجريبي إلى النموذج الوطني</p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-label">أول 12 شهرًا</div>
+        <div class="tl-line"></div>
+        <div class="tl-content">اعتماد السياسة والإجراءات والنماذج، تفعيل SOPs، بناء وتشغيل Dashboard، تطبيق تجريبي على 3–5 شراكات مختارة، رفع تقرير تقييم وقرار تعميم.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-label">خلال 3 سنوات</div>
+        <div class="tl-line"></div>
+        <div class="tl-content">بناء محفظة شراكات مستدامة مرتبطة بالركائز الست، تحسين المؤشرات بناءً على البيانات الفعلية، توسيع المبادرات ذات الأثر العالي، مراجعة السياسة سنويًا.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-label">خلال 5 سنوات</div>
+        <div class="tl-line"></div>
+        <div class="tl-content">ترسيخ نموذج وطني للشراكات المجتمعية في التبرع وزراعة الأعضاء، محفظة قابلة للقياس والاستدامة، نماذج أثر موثقة وقابلة للتكرار.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PILOT ═══════════════════ -->
+<section id="pilot">
+  <div class="container">
+    <h2 class="sec-title">نموذج التطبيق التجريبي</h2>
+    <p class="sec-subtitle">مرحلة التحقق قبل التعميم — 6 أشهر، 3 إلى 5 شراكات</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>العنصر</th><th>المقترح</th></tr></thead>
+        <tbody>
+          <tr><td>عدد الشراكات</td><td>3 إلى 5 شراكات مختارة (قائمة أو جديدة)</td></tr>
+          <tr><td>مدة التجربة</td><td>6 أشهر</td></tr>
+          <tr><td>نطاق التجربة</td><td>شراكات قائمة يمكن تطبيق SOPs عليها وشراكات جديدة</td></tr>
+          <tr><td>أدوات التطبيق</td><td>SOPs + النماذج التشغيلية + Dashboard Data Dictionary</td></tr>
+          <tr><td>المخرج النهائي</td><td>تقرير تقييم شامل وقرار تعميم المنظومة</td></tr>
+          <tr><td>موعد المراجعة</td><td>بعد 6 أشهر من بدء التطبيق التجريبي</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ RISKS ═══════════════════ -->
+<section id="risks">
+  <div class="container">
+    <h2 class="sec-title">المخاطر والضوابط</h2>
+    <p class="sec-subtitle">كل خطر له ضابط مقابل مدمج في المنظومة</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>الخطر</th><th>الضابط</th></tr></thead>
+        <tbody>
+          <tr><td>شراكات شكلية بلا أثر</td><td>ربط القبول بالركائز والمؤشرات — لا اعتماد دون مؤشر</td></tr>
+          <tr><td>شريك غير مؤهل</td><td>تقييم الشريك Due Diligence قبل أي اتفاقية</td></tr>
+          <tr><td>تأخر التنفيذ</td><td>SLA محدد وتصعيد واضح لكل مرحلة</td></tr>
+          <tr><td>ضعف البيانات</td><td>قاموس بيانات موحد وقواعد تحقق</td></tr>
+          <tr><td>ضعف قياس الأثر</td><td>KPI / Outcome / Impact مبنية قبل التوقيع</td></tr>
+          <tr><td>مخاطر إعلامية أو خصوصية</td><td>مراجعة المحتوى وضوابط الخصوصية قبل النشر</td></tr>
+          <tr><td>دعم مالي أو عيني غير منضبط</td><td>ضوابط نظامية ومراجعة قبل التوقيع</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FILES ═══════════════════ -->
+<section id="files">
+  <div class="container">
+    <h2 class="sec-title">محتويات الحزمة</h2>
+    <p class="sec-subtitle">13 مخرجًا في حزمة واحدة مترابطة — يونيو 2026</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>#</th><th>اسم الملف</th><th>النوع</th><th>الغرض</th><th>الاستخدام الأساسي</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>العرض_التنفيذي_لمنظومة_الشراكات_المجتمعية_غير_الربحية_بهوية_المركز</td>
+            <td>PPTX</td>
+            <td>عرض تنفيذي مرئي للإدارة العليا</td>
+            <td>العرض على الإدارة واتخاذ القرار</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>العرض_التنفيذي_لمنظومة_الشراكات_المجتمعية_غير_الربحية_بهوية_المركز</td>
+            <td>PDF</td>
+            <td>نسخة PDF من العرض التنفيذي</td>
+            <td>المشاركة والأرشفة والطباعة</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>الخطة_الاستراتيجية_والتنفيذية_للشراكات_المجتمعية_غير_الربحية_محدثة</td>
+            <td>DOCX</td>
+            <td>الخطة الاستراتيجية والتنفيذية الكاملة</td>
+            <td>المراجعة الفنية، الاعتماد، التطبيق</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>سياسة_إدارة_الشراكات_المجتمعية_غير_الربحية_مطورة</td>
+            <td>DOCX</td>
+            <td>السياسة المطورة الشاملة (v1.0 — يونيو 2026)</td>
+            <td>الاعتماد، المراجعة القانونية، التطبيق</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>دليل_الإجراءات_التشغيلية_للشراكات_المجتمعية_غير_الربحية_SOPs_محدث</td>
+            <td>DOCX</td>
+            <td>دليل SOPs المحدث — 9 إجراءات تشغيلية كاملة</td>
+            <td>التطبيق التجريبي والتشغيل اليومي</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>دليل الإجراءات التشغيلية لإدارة الشراكات المجتمعية غير الربحية</td>
+            <td>DOCX</td>
+            <td>نسخة داعمة من دليل الإجراءات</td>
+            <td>المراجعة الفنية والمقارنة</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>دليل_تشغيل_الشراكات_المجتمعية_غير_الربحية</td>
+            <td>DOCX</td>
+            <td>دليل تشغيل الشراكات — مرجع العمل اليومي</td>
+            <td>الفرق التشغيلية والمالكون التشغيليون</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>قاموس_بيانات_Dashboard_للشراكات_المجتمعية_غير_الربحية_محدث</td>
+            <td>DOCX</td>
+            <td>قاموس بيانات Dashboard Data Dictionary (v1.0)</td>
+            <td>بناء وتشغيل Dashboard، توحيد البيانات</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>حزمة_الشراكات_المجتمعية_غير_الربحية_تشغيلي</td>
+            <td>XLSX</td>
+            <td>Excel التشغيلي — نماذج التقييم والمتابعة والمؤشرات</td>
+            <td>التطبيق التجريبي والمتابعة والتقارير</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>flowchart_دورة_حياة_الشراكات_المجتمعية_غير_الربحية</td>
+            <td>SVG</td>
+            <td>رسم بياني لدورة حياة الشراكة (صيغة SVG)</td>
+            <td>العروض والوثائق والتوثيق المرئي</td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>flowchart_دورة_حياة_الشراكات_المجتمعية_غير_الربحية</td>
+            <td>HTML</td>
+            <td>رسم بياني تفاعلي لدورة حياة الشراكة</td>
+            <td>العرض في المتصفح والتدريب</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>horazantal logo</td>
+            <td>SVG</td>
+            <td>شعار المركز السعودي لزراعة الأعضاء (أفقي)</td>
+            <td>الهوية البصرية لجميع المخرجات</td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>scot Brand Identity</td>
+            <td>PDF</td>
+            <td>دليل الهوية البصرية للمركز</td>
+            <td>مرجع الهوية البصرية للتطبيق على كل المخرجات</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ HOW TO USE ═══════════════════ -->
+<section id="how-to-use">
+  <div class="container">
+    <h2 class="sec-title">طريقة استخدام الحزمة</h2>
+    <p class="sec-subtitle">كل سيناريو له مجموعة ملفات محددة</p>
+
+    <div class="cards cards-3">
+      <div class="card">
+        <div class="card-icon">🎤</div>
+        <h3>عند العرض على الإدارة</h3>
+        <p>العرض التنفيذي (PPTX) + نسخة PDF + هذه الصفحة كفهرس مرجعي. التركيز على المشكلة، الحل، الركائز، والقرارات المطلوبة.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔍</div>
+        <h3>عند المراجعة الفنية</h3>
+        <p>الخطة الاستراتيجية + السياسة المطورة + دليل SOPs + قاموس بيانات Dashboard. للتدقيق الفني والقانوني قبل الاعتماد.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧪</div>
+        <h3>عند التطبيق التجريبي</h3>
+        <p>Excel التشغيلي + دليل SOPs + قاموس بيانات Dashboard + Flowchart. هذه هي أدوات العمل اليومي والمتابعة.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>عند المتابعة الدورية</h3>
+        <p>Dashboard + تقارير الأداء ربع السنوية + تقارير الأثر + سجل المخاطر. للإدارة والقيادة واتخاذ القرار.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ EMAIL ═══════════════════ -->
+<section id="email">
+  <div class="container">
+    <h2 class="sec-title">صيغة البريد المقترحة لإرسال الحزمة</h2>
+    <p class="sec-subtitle">بريد رسمي جاهز للنسخ والتعديل</p>
+
+    <div class="email-box" id="emailSection">
+      <div class="email-header-row">
+        <div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:4px">الموضوع:</div>
+          <div class="email-subject">حزمة منظومة الشراكات المجتمعية غير الربحية — طلب الاطلاع والتوجيه</div>
+        </div>
+        <button class="btn-copy no-print" onclick="copyEmail()">📋 نسخ نص البريد</button>
+      </div>
+      <div class="email-body" id="emailText">السلام عليكم ورحمة الله وبركاته
+
+سعادة/ .................................. حفظه الله
+
+إشارة إلى العمل على بناء منظومة الشراكات المجتمعية غير الربحية لدعم توجهات المركز السعودي لزراعة الأعضاء، أرفق لسعادتكم الحزمة التنفيذية المقترحة، والتي تم إعدادها بهدف تحويل الشراكات من اتفاقيات ومبادرات متفرقة إلى منظومة مؤسسية قابلة للتطبيق والقياس والمتابعة.
+
+تتضمن الحزمة المرفقة ما يلي:
+1. العرض التنفيذي لمنظومة الشراكات المجتمعية غير الربحية.
+2. الخطة الاستراتيجية والتنفيذية للشراكات المجتمعية غير الربحية.
+3. السياسة المطورة لإدارة الشراكات المجتمعية غير الربحية.
+4. دليل الإجراءات التشغيلية SOPs.
+5. قاموس بيانات Dashboard.
+6. ملف Excel التشغيلي للنماذج والمتابعة.
+7. Flowchart دورة حياة الشراكة.
+8. فهرس محتويات الحزمة وطريقة الاستخدام.
+
+وتقوم الحزمة على مبدأ رئيسي مفاده أن نجاح الشراكات لا يقاس بعدد الاتفاقيات الموقعة فقط، بل بمدى الأثر المتحقق على الركائز الاستراتيجية للمركز، ومنها زيادة عدد المتبرعين، وتعزيز الوعي المجتمعي، ودعم برامج زراعة الأعضاء، وتمكين الأبحاث والابتكار، وتطوير الامتيازات والمزايا للمتبرعين وذويهم، وبناء شراكات استراتيجية وتنموية مستدامة.
+
+نأمل من سعادتكم التكرم بالاطلاع والتوجيه بما ترونه مناسبًا، مع مقترح البدء بتطبيق تجريبي على عدد من الشراكات المختارة لمدة ستة أشهر، ورفع تقرير دوري عن الأداء والأثر والمخاطر قبل التعميم.
+
+وتفضلوا بقبول فائق الاحترام والتقدير.
+
+الاسم: ..................................
+الإدارة: ..................................
+التاريخ: ..................................</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ DECISION ═══════════════════ -->
+<section id="decision">
+  <div class="container">
+    <h2 class="sec-title">القرار المطلوب من الإدارة</h2>
+    <p class="sec-subtitle">سبعة قرارات إدارية لتفعيل المنظومة</p>
+
+    <div class="decisions">
+      <div class="decision-item">
+        <div class="dec-num">1</div>
+        <div class="dec-text">اعتماد المنظومة كإطار عمل لإدارة الشراكات المجتمعية غير الربحية في المركز السعودي لزراعة الأعضاء.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">2</div>
+        <div class="dec-text">اعتماد الخطة الاستراتيجية والسياسة المطورة والإجراءات التشغيلية والنماذج كحزمة تشغيلية رسمية.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">3</div>
+        <div class="dec-text">تكليف قسم الشراكات المجتمعية كمالك تشغيلي للمنظومة ومنسق للتطبيق والمتابعة.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">4</div>
+        <div class="dec-text">الموافقة على التطبيق التجريبي على 3 إلى 5 شراكات لمدة 6 أشهر، مع مخرج تقرير تقييم وقرار تعميم.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">5</div>
+        <div class="dec-text">تفعيل جمع البيانات وفق قاموس Dashboard Data Dictionary الموحد لضمان موثوقية المؤشرات.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">6</div>
+        <div class="dec-text">رفع تقرير ربع سنوي عن الأداء والأثر والمخاطر إلى الجهة المختصة لدعم القرار الإداري.</div>
+      </div>
+      <div class="decision-item">
+        <div class="dec-num">7</div>
+        <div class="dec-text">مراجعة المنظومة بعد 6 أشهر من التطبيق التجريبي لتقييم الأثر واتخاذ قرار التعميم أو التطوير.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CONCLUSION ═══════════════════ -->
+<section id="conclusion" style="background: var(--gradient); color: white;">
+  <div class="container">
+    <div style="text-align:center;max-width:700px;margin:0 auto">
+      <img src="assets/logo.svg" alt="شعار المركز" style="height:44px;filter:brightness(0) invert(1);margin-bottom:28px">
+      <h2 style="font-size:24px;font-weight:800;margin-bottom:20px;line-height:1.5">
+        منظومة الشراكات المجتمعية غير الربحية<br>هي انتقال من إدارة اتفاقيات إلى إدارة أثر.
+      </h2>
+      <p style="opacity:.9;margin-bottom:36px;font-size:15px;line-height:1.9">
+        لتحقيق هذا الانتقال، نحتاج خمسة عناصر متكاملة:
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-bottom:28px">
+        <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:14px;border-radius:10px;font-size:13px;font-weight:600">✦ ركيزة واضحة</div>
+        <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:14px;border-radius:10px;font-size:13px;font-weight:600">✦ شريك مؤهل</div>
+        <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:14px;border-radius:10px;font-size:13px;font-weight:600">✦ مبادرة قابلة للقياس</div>
+        <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:14px;border-radius:10px;font-size:13px;font-weight:600">✦ بيانات موثوقة</div>
+        <div style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:14px;border-radius:10px;font-size:13px;font-weight:600">✦ قرار إداري</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer>
+  <img src="assets/logo.svg" alt="المركز السعودي لزراعة الأعضاء">
+  <div class="footer-tagline">المركز السعودي لزراعة الأعضاء</div>
+  <p>منظومة الشراكات المجتمعية غير الربحية — حزمة مشروع يونيو 2026</p>
+  <p style="margin-top:8px;font-size:11px">هذه الصفحة دستور توثيقي للمشروع | v1.0 | للاستخدام الداخلي</p>
+</footer>
+
+<script>
+function copyEmail() {
+  const text = document.getElementById('emailText').innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const btn = document.querySelector('.btn-copy');
+    const orig = btn.textContent;
+    btn.textContent = '✅ تم النسخ!';
+    btn.style.background = '#168B4D';
+    setTimeout(() => { btn.textContent = orig; btn.style.background = ''; }, 2500);
+  }).catch(() => {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    alert('تم نسخ نص البريد!');
+  });
+}
+</script>
+
+</body>
+</html>
